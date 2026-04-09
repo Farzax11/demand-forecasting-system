@@ -1,0 +1,10 @@
+model.joblib
+__pycache__/
+*.pyc
+*.pyo
+.env
+.vscode/
+*.egg-info/
+dist/
+build/
+.DS_Store
