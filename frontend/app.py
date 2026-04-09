@@ -12,7 +12,7 @@ import seaborn as sns
 import io
 from datetime import datetime, date, time
 
-API_BASE = "http://localhost:8080"
+API_BASE = "https://demand-forecasting-system-zjg4.onrender.com"
 
 st.set_page_config(
     page_title="Smart Demand Forecasting",
